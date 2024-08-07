@@ -1,0 +1,3 @@
+Excel training, it’s so incredibly important! The range of courses for quick tips and tricks, productivity, shortcuts and basics is huge, but the one thing that was missing in the space was a training that focuses on how to use Excel well: a training on Best Practice and design. How can you encourage yourself, your colleagues, and your company to define what a good Excel model looks like? 
+
+[read more](https://www.perfectxl.com/blog/excel-tips/best-practice-excel-business-course/)
