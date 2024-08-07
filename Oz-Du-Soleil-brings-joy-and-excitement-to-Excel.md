@@ -1,0 +1,3 @@
+Oz du Soleil, an [Excel MVP](https://mvp.microsoft.com/en-us/PublicProfile/5001226?fullName=Oz%20du%20Soleil), is a true Excel hero and easily worthy of wearing his underpants on the outside of his pants… a true superhero in the Excel communities. His superpower is bringing charisma, storytelling, and flare to Microsoft Excel. From videos, to training, to presentations, he continues to bring a sense of excitement to something that many find dull. I got the chance to call him and ask him some questions relating to his interactions with the wider Excel community.
+
+[read more](https://www.perfectxl.com/blog/excel-heroes/oz-du-soleil-brings-joy-and-excitement-to-excel/)
