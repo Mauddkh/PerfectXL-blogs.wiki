@@ -1,0 +1,3 @@
+Excel enables users to hide things, such as rows, columns, formulas, and even whole sheets. This is often done to simplify the “workings” of the model for users that might be less familiar with its structure, or users that simply don’t need to see everything to work with the file. In many cases it’s actually quite a clever solution in which users just see the few cells or sheets that are relevant to them.
+
+[read more](https://www.perfectxl.com/blog/excel-tips/finding-hidden-information-in-excel/)
