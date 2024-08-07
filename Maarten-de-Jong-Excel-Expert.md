@@ -1,0 +1,3 @@
+Maarten is an analytics expert with a deep understanding of Excel. His love of problem solving, automation, and his years of experience make him a serious financial modelling powerhouse. In this article you’ll learn a bit more about Maarten, both as a person, and as a professional. If you’re looking for help with any Excel related project he is your guy and here’s why.
+
+[read more](https://www.perfectxl.com/blog/excel-heroes/maarten-de-jong/)
