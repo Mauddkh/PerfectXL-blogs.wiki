@@ -1,0 +1,5 @@
+In this article we’ll take you behind the scenes of the development of the new [Risk Finder’s](https://www.perfectxl.com/excel-tools/perfectxl-risk-eliminator/new-perfectxl-risk-finder/) ‘risk inspections’. We’ll explain how we classify risks and how we maintain the quality and speed of the software.
+
+The results of these ‘risk inspections’ are presented to the end user based on risk level and risk category, and with suggestions for improvement. Each risk is described thoroughly, and, where possible, also illustrated visually. In addition, the Risk Finder refers back to the location of the problem in the original Excel file with a link, so that the problem can be solved immediately.
+
+[read more](https://www.perfectxl.com/blog/perfectxl-updates/test-driven-development-specification-documents-and-unit-tests/)
