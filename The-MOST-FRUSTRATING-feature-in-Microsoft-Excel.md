@@ -1,3 +1,5 @@
 Many Excel users openly show their appreciation for the software. The flexibility it offers an end user almost guarantees that its approval ratings clearly outpace any ERP. People love how easy it is to get started in Excel, how flexible it is, and how widely known the tool is. While this is all true, the tool can also be frustrating sometimes.
 
+I asked several Excel experts across the world what they considered to be the most frustrating feature the tool has, the answers varied. There were complaints about visualizations in Excel and its limited capacity to make nice graphs and visuals, there were complaints about conditional formats, and about how Excel does certain things when multiple models are open at once, but there was one feature that was clearly mentioned more than any other.
+
 [read more](https://www.perfectxl.com/blog/excel-tips/the-most-frustrating-feature-in-microsoft-excel/)
