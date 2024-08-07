@@ -1,0 +1,3 @@
+Many Excel users openly show their appreciation for the software. The flexibility it offers an end user almost guarantees that its approval ratings clearly outpace any ERP. People love how easy it is to get started in Excel, how flexible it is, and how widely known the tool is. While this is all true, the tool can also be frustrating sometimes.
+
+[read more](https://www.perfectxl.com/blog/excel-tips/the-most-frustrating-feature-in-microsoft-excel/)
