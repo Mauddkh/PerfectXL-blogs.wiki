@@ -1,0 +1,3 @@
+What do you do when Excel asks you to ‘save your changes’ when you didn’t consciously change anything? Or what if you receive a newer version of a file from a client or coworker, without any explanation of the changes that were made? We’ll help you discover the exact differences between two workbooks, so you can review the changes manually.
+
+[read more](https://www.perfectxl.com/blog/excel-tips/what-changes-were-made-to-your-excel-model/)
