@@ -1,0 +1,3 @@
+Henk Vlootman is a [Microsoft data platform MVP](https://mvp.microsoft.com/en-us/PublicProfile/5000207?fullName=Henk%20Vlootman) with a background in Excel. He now works mostly with things like Power Pivot, PowerBI, and a bit of Power Query, efficiently creating dashboards and helping businesses in a general sense get their data in order. From architectural consulting on how a company can better manage data storage and retrieval to building clear, straightforward dashboards, Henk does it all!
+
+[read more](https://www.perfectxl.com/blog/excel-heroes/henk-vlootman/)
