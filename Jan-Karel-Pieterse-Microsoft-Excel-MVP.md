@@ -1,0 +1,3 @@
+Jan Karel is one of the most experienced and prolific Excel users in the world. He has been a Microsoft MVP for 20 years now and is respected in the community of Excel users worldwide. He’s also down to earth, hardworking, personable, and has a natural formality which really makes you feel like you are talking to one of the greats when you hear his perspectives. He specializes in validating models and in VBA code, I interviewed him to learn more about him not only professionally but also personally.
+
+[read more](https://www.perfectxl.com/blog/excel-heroes/jan-karel-pieterse/)
